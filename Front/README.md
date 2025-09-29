@@ -4,14 +4,14 @@
 
 ---
 
-# 🌐 TalentUpFront
+# 🌐 SIBCEBFront
 
 ![React](https://img.shields.io/badge/react-19.0.0-blue.svg)
 ![Vite](https://img.shields.io/badge/vite-6.2.0-purple.svg)
 ![TailwindCSS](https://img.shields.io/badge/tailwind-4.1.3-38bdf8.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-Interface web do sistema **TalentUp** — uma plataforma de gerenciamento de estágios com módulos para candidatos, empresas, vagas e inscrições. Este front-end conecta-se diretamente à API RESTful do [TalentUpBack](https://github.com/anacamilly/talentupback).
+Interface web do sistema **SIBCEB** — uma plataforma de gerenciamento de estágios com módulos para candidatos, empresas, vagas e inscrições. Este front-end conecta-se diretamente à API RESTful do [SIBCEBBack](https://github.com/lucasbpc2002/Sibceb-1.0/tree/main/Back).
 
 ---
 
