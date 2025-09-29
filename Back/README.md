@@ -1,5 +1,5 @@
-# 🌐 TalentUpBack 
-#### Back-end da plataforma TalentUp — sistema de gerenciamento de vagas de estágio com módulos para candidatos, empresas, vagas e inscrições.
+# 🌐 SIBCEBBack 
+#### Back-end da plataforma SIBCEB — sistema de busca e candidatura de vagas de estágio e bolsa com módulos para candidatos, empresas, vagas e inscrições.
 ---
 
 ## 🚀 Stack Tecnológica
